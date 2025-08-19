@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>subt_3d_mapping</name>
+  <version>0.0.1</version>
+  <description>A package for generating 3D pointcloud maps in the DARPA Subterranean challenge.</description>
+
+  <maintainer email="ashton@openrobotics.org">Ashton Larkin</maintainer>
+  <maintainer email="michael@openrobotics.org">Michael Carroll</maintainer>
+
+  <license>Apache License 2.0</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <depend>laser_assembler</depend>
+  <depend>nodelet</depend>
+  <depend>pcl_ros</depend>
+  <depend>roscpp</depend>
+  <depend>sensor_msgs</depend>
+</package>
